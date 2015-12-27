@@ -1,1 +1,2 @@
-Welcome to the MonitoringServer wiki!
+Welcome to the Monitoring Server wiki!
+
