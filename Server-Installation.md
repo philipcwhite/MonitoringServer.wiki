@@ -8,7 +8,7 @@
 
 4. Copy the Monitoring folder to C:\inetpub\wwwroot.  Set this up as an ASP.Net Application and make sure it's App Pool is running as Network Service.  To do this, open IIS Manager, expand localhost and then sites.  Right click on Monitoring and select "Convert to Application"
 
-5. Install the services by running the installers included in the release: MonitoringCollectorWS, MonitoringDataEngineWS, MonitoringEventEngineWS.
+5. Install the services by running the installer included in the release: MonitoringServerSetup.msi
 
 6. The Collector needs access to read and write to the installation folder.  You must grant the "Network Service" account write access this folder.  
 
