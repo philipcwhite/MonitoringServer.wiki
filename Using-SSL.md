@@ -4,22 +4,22 @@ When the Agent and server are run for the first time they will create configurat
 
 The Agent will create a configuration file called MonitoringAgent.xml
 
-`<Agent>`
-  `<Configuration Property="server" Value="localhost" />`
-  `<Configuration Property="tcp_port" Value="10000" />`
-  `<Configuration Property="ssl_enabled" Value="False" />`
-`</Agent>`
+`<Agent>
+      <Configuration Property="server" Value="localhost" />
+      <Configuration Property="tcp_port" Value="10000" />
+      <Configuration Property="ssl_enabled" Value="False" />
+</Agent>`
 
 To enable SSL communications on the agent, change the configuration value for ssl_enabled from False to True.  Save the configuration and restart the agent.  
 
 On the Monitoring Server the configuration file is currently called ServerConfiguration.xml.  In a future release this file will most likely be updated to reflect the Agent file.
 
-`<server-config>`
-  `<object class="server" parameter="server" value="localhost" />`
-  `<object class="server" parameter="tcp_listen" value="10000" />`
-  `<object class="server" parameter="ssl_enabled" value="false" />`
-  `<object class="server" parameter="cert_pass" value="password" />`
-`</server-config>`
+`<server-config>
+  <object class="server" parameter="server" value="localhost" />
+  <object class="server" parameter="tcp_listen" value="10000" />
+  <object class="server" parameter="ssl_enabled" value="false" />
+  <object class="server" parameter="cert_pass" value="password" />
+</server-config>`
 
 For this file you need to change the configuration value for ssl_enabled from False to True as well.  Restart the MonitoringCollector service and SSL will be enabled on the Collector.
 
