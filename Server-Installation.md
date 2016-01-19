@@ -1,5 +1,3 @@
-# Installation
-
 1.  Download the Monitoring Server https://github.com/philipcwhite/MonitoringServer/releases
 
 2. Install SQL Server (Express is fine).  
