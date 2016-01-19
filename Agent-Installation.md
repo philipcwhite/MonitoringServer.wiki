@@ -1,5 +1,3 @@
-#Installation
-
 1. Download the Monitoring Agent from https://github.com/philipcwhite/MonitoringAgent/releases
 
 2. Run the Installer
