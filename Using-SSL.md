@@ -12,7 +12,7 @@ The Agent will create a configuration file called MonitoringAgent.xml
 
 To enable SSL communications on the agent, change the configuration value for ssl_enabled from False to True.  Save the configuration and restart the agent.  
 
-On the Monitoring Server the configuration file is currently called ServerConfiguration.xml.  In a future release this file will most likely be updated to reflect the Agent file.
+On the Monitoring Server the configuration file is called MonitoringCollector.xml.  
 
 `<server-config>
   <object class="server" parameter="server" value="localhost" />
