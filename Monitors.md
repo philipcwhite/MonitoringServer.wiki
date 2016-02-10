@@ -3,18 +3,27 @@ The Monitoring Agent monitors all of the data below every 5 minutes and sends it
 ## System Parameters
 
 **Hostname:** NetBIOS name
+
 **Domain:** Server Domain or Workgroup
+
 **IP Address:** IPV4 Address
+
 **Operating System:** OS name, version, and architecture
+
 **Processors:** Total number of processors (cores)
+
 **Memory:** Total memory in MB
+
 **Last Updated:** Agent collect date
 
 ## System Monitors
 
 **Processor:** Total Utilization % of all processors
+
 **Memory:** Total Utilization %
+
 **Pagefile:** Total Utilization %
+
 **Local Disk:** Active time and free space % for all instances
 
 ## Services
